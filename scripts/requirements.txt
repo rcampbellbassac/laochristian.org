@@ -1,2 +1,2 @@
-openai==3.66.0
+openai==3.69.1
 google-genai==3.8.0
